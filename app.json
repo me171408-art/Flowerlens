@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "FlowerLens - Plant & Flower Identifier",
+    "slug": "flowerlens",
+    "scheme": "flowerlens",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.sahabettinadiyaman.flowerlens",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#1D9E75"
+        }
+      ],
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-9069087772920691~1375638953"
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "FlowerLens uses your camera to photograph flowers for AI identification."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "FlowerLens uses your location to show local weather and watering tips."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "FlowerLens accesses your photos to identify flowers.",
+          "cameraPermission": "FlowerLens uses your camera to photograph flowers for AI identification."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "355c75f5-5c7a-49fd-8aeb-040d24756055"
+      }
+    },
+    "owner": "mehmet678960"
+  }
+}

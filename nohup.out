@@ -1,0 +1,10 @@
+env: load .env
+env: export EXPO_PUBLIC_GEMINI_API_KEY
+Starting project at /Users/sahabettinadiyaman/Downloads/FlowerLens-Android
+No 'iosAppId' was provided. The native Google Mobile Ads SDK will crash on iOS without it.
+› Port 8081 is running this app in another window
+  /Users/sahabettinadiyaman/Downloads/FlowerLens-Android (pid 84025)
+Input is required, but 'npx expo' is in non-interactive mode.
+Required input:
+> Use port 8082 instead?
+› Skipping dev server

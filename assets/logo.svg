@@ -1,0 +1,32 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1024" height="1024" fill="#1D9E75"/>
+
+  <!-- Flower Petals -->
+  <g transform="translate(512, 420)">
+    <!-- Petal 1 -->
+    <ellipse cx="0" cy="-100" rx="45" ry="90" fill="#E8F5E9" transform="rotate(0)"/>
+    <!-- Petal 2 -->
+    <ellipse cx="0" cy="-100" rx="45" ry="90" fill="#C8E6C9" transform="rotate(72)"/>
+    <!-- Petal 3 -->
+    <ellipse cx="0" cy="-100" rx="45" ry="90" fill="#A5D6A7" transform="rotate(144)"/>
+    <!-- Petal 4 -->
+    <ellipse cx="0" cy="-100" rx="45" ry="90" fill="#81C784" transform="rotate(216)"/>
+    <!-- Petal 5 -->
+    <ellipse cx="0" cy="-100" rx="45" ry="90" fill="#66BB6A" transform="rotate(288)"/>
+  </g>
+
+  <!-- Flower Center -->
+  <circle cx="512" cy="420" r="35" fill="#FFCA28"/>
+
+  <!-- Camera Lens Outer Ring -->
+  <circle cx="512" cy="650" r="120" fill="none" stroke="#FFFFFF" stroke-width="20" opacity="0.9"/>
+
+  <!-- Camera Lens Inner -->
+  <circle cx="512" cy="650" r="85" fill="#FFFFFF" opacity="0.2"/>
+  <circle cx="512" cy="650" r="60" fill="#FFFFFF" opacity="0.3"/>
+  <circle cx="512" cy="650" r="35" fill="#FFFFFF" opacity="0.9"/>
+
+  <!-- Lens Reflection -->
+  <ellipse cx="532" cy="630" rx="15" ry="10" fill="#FFFFFF" opacity="0.6"/>
+</svg>
